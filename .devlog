@@ -1,1 +1,2 @@
 2026-11-26T09:15:52+07:00 - feat(wayland): initialize Rust layer-shell transparent overlay window
+2026-11-26T10:54:54+07:00 - feat(hyprland): subscribe to Hyprland IPC active window geometry events
