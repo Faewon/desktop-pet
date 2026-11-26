@@ -21,3 +21,4 @@
 2026-11-26T18:47:04+07:00 - perf(render): reduce idle frame redraw overhead for zero-bloat footprint
 2026-11-26T19:38:05+07:00 - docs: refine Futaba README and Hyprland setup instructions
 2026-11-26T21:07:02+07:00 - feat(wayland): initialize Rust layer-shell transparent overlay window
+2026-11-26T21:36:03+07:00 - feat(hyprland): subscribe to Hyprland IPC active window geometry events
