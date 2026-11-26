@@ -19,3 +19,4 @@
 2026-11-26T18:17:03+07:00 - feat(reactions): react to active media playback and focused app classes
 2026-11-26T18:18:38+07:00 - fix(wayland): prevent input-region capture outside pet hitbox
 2026-11-26T18:47:04+07:00 - perf(render): reduce idle frame redraw overhead for zero-bloat footprint
+2026-11-26T19:38:05+07:00 - docs: refine Futaba README and Hyprland setup instructions
