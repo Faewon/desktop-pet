@@ -2,3 +2,4 @@
 2026-11-26T10:54:54+07:00 - feat(hyprland): subscribe to Hyprland IPC active window geometry events
 2026-11-26T13:07:02+07:00 - feat(physics): add gravity, bounce damping, and window-edge perching
 2026-11-27T18:40:52+07:00 - feat(physics): implement cursor grab and velocity-based toss mechanics
+2026-11-27T20:53:35+07:00 - feat(sprites): load Futaba Sakura pixel-art idle and walking sprite sheets
