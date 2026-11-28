@@ -5,3 +5,4 @@
 2026-11-27T20:53:35+07:00 - feat(sprites): load Futaba Sakura pixel-art idle and walking sprite sheets
 2026-11-27T23:35:41+07:00 - feat(reactions): react to active media playback and focused app classes
 2026-11-28T16:32:45+07:00 - fix(wayland): prevent input-region capture outside pet hitbox
+2026-11-28T17:33:45+07:00 - perf(render): reduce idle frame redraw overhead for zero-bloat footprint
