@@ -7,3 +7,4 @@
 2026-11-28T16:32:45+07:00 - fix(wayland): prevent input-region capture outside pet hitbox
 2026-11-28T17:33:45+07:00 - perf(render): reduce idle frame redraw overhead for zero-bloat footprint
 2026-11-28T23:25:59+07:00 - docs: refine Futaba README and Hyprland setup instructions
+2026-11-28T23:33:10+07:00 - feat(wayland): initialize Rust layer-shell transparent overlay window
