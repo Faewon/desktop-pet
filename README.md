@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png?v=2" alt="Futaba Desktop Pet Banner" width="100%"/>
+<img src="assets/banner.png?v=3" alt="Futaba Desktop Pet Banner" width="100%"/>
 
 <br/><br/>
 
